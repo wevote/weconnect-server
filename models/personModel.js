@@ -31,6 +31,7 @@ const PERSON_FIELDS_ACCEPTED = {
   emailPreferred: 'STRING',
   firstName: 'STRING',
   firstNamePreferred: 'STRING',
+  githubUrl: 'STRING',
   lastName: 'STRING',
   linkedInUrl: 'STRING',
   location: 'STRING',
